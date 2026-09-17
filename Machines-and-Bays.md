@@ -28,14 +28,14 @@ Nothing is refused silently. The tooltip names the rule that applied, and so doe
 
 ## Bays and upgrades
 
-A Workbay starts with eight bays. The **UPGRADES** screen adds:
+A Workbay starts with **two bays**, and each Expansion Plate adds one up to a hard ceiling of **eight**. The **UPGRADES** screen adds:
 
 - more bays,
 - more private dimensions,
 - higher transfer rates on links,
 - chunk loading, if you want the network to keep working while you are away.
 
-Upgrades are built on a **Housing** - Shopsteel, obsidian or an Ender Eye, depending on tier.
+Every upgrade is built on a **Housing**, and they all share one crafting shape with a different item in the middle - the full table is in [[Recipes and Upgrades]].
 
 ## Faces
 
