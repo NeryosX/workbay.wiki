@@ -5,10 +5,15 @@
 **Playing**
 
 - [[Getting Started]]
+- [[Recipes and Upgrades]]
 - [[Machines and Bays]]
 - [[Connectors and FLOW]]
 - [[Rooms]]
 - [[Networks and Locking]]
+
+**Running a server**
+
+- [[Server Configuration]]
 
 **Help**
 
