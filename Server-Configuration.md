@@ -1,0 +1,62 @@
+# Server Configuration
+
+Server-side options live in `workbay-server.toml` in the config folder. Defaults below are what ships with the mod.
+
+## Bays, networks and rooms
+
+| Option | Default | What it does |
+| --- | :-: | --- |
+| `maxBaysPerWorkbay` | 8 | Hard ceiling on bays, whatever Expansion Plates a player has. The base Workbay grants two. |
+| `maxNetworksPerPlayer` | 2 | How many separate Workbay networks one player may own. |
+| `roomsLoadWithWorkbay` | false | Whether Rooms in a Workbay bays stay loaded while the Workbay chunk is. |
+| `blockSounds` | true | Whether a Workbay makes any sound at its own position. |
+
+## Links and throughput
+
+| Option | Default | What it does |
+| --- | :-: | --- |
+| `linkDefaultRate` | 8 | What one move of a new link is worth, per resource. |
+| `linkMaxRate` | 64 | The ceiling on one link rate, before Impellers. |
+| `linkDefaultSpeed` | 20 | Ticks between moves for a new link. |
+| `impellerStep` | 2 | What one Impeller multiplies a link by. |
+| `maxImpellers` | 2 | How many Impellers one Workbay may hold. |
+| `allowCrossDimensionLinks` | true | Whether the Resonator upgrade does anything. Off means no link may cross a dimension. |
+
+## Chunk loading
+
+These decide what the Anchor upgrade is allowed to do. On a busy server this is the section to look at first.
+
+| Option | Default | What it does |
+| --- | :-: | --- |
+| `allowAnchors` | true | Whether the Anchor upgrade does anything at all. Off means nothing is ever kept loaded while nobody is there. |
+| `maxAnchoredWorkbaysPerPlayer` | 4 | How many of one player Workbays may force-load at once. |
+| `anchorGraceMinutes` | 5 | How long a player anchored Workbays keep running after they log out. |
+| `chunkTicketRadius` | 1 | How far every ticket the mod holds reaches, in chunks. 1 holds 9 chunks, 2 holds 25. |
+
+## Power
+
+Both default to zero, so a Workbay costs no energy out of the box. Raise them if you want links to have a running cost.
+
+| Option | Default | What it does |
+| --- | :-: | --- |
+| `powerPerLinkPerTick` | 0 | FE per tick each switched-on link draws, whether or not it moves anything. |
+| `powerPerMove` | 0 | FE one link draws for one move. |
+
+## Client options
+
+These are per-player and live in the client config, not the server one.
+
+| Option | Default | What it does |
+| --- | :-: | --- |
+| `showHostabilityInTooltips` | true | Adds one line to every block tooltip saying whether hosting is possible. |
+| `renderMiniatures` | true | Draws a miniature of each hosted machine in the display case. Turn off on a weak GPU. |
+
+## Notes for server owners
+
+- Workbay adds no forced chunk loading unless a player builds an Anchor, and `allowAnchors = false` removes that possibility entirely.
+- Measured cost is around 0.05 ms per tick per busy network, and a network holds at most 64 links.
+- Every packet the mod sends is bounded and validated server-side, and a menu is budgeted to 80 actions per five ticks.
+
+---
+
+See also: [[Recipes and Upgrades]] and [[Connectors and FLOW]].
