@@ -1,12 +1,12 @@
 # Server Configuration
 
-Workbay has two config files. Both are plain TOML and neither needs a restart of anything but
-the world.
+Workbay has three config files.
 
 | File | Where it lives | Who it is for |
 | --- | --- | --- |
-| `workbay-server.toml` | `<world>/serverconfig/` - it is a NeoForge **server** config, so each world carries its own copy | The host. Everything on this page except the last section. |
+| `workbay-server.toml` | `<world>/serverconfig/` - it is a NeoForge **server** config, so each world carries its own copy | The host. Everything on this page except the last two sections. |
 | `workbay-client.toml` | `config/` in the instance | Each player, for their own client. |
+| `workbay-mixins.properties` | `config/` in the instance | The host, once. Read before Minecraft's own classes load, so it is the one file here that needs a full restart. |
 
 A new world copies its server config from the instance's `defaultconfigs/` folder, which is where
 a modpack ships its own values - see **[[Modpacks]]**.
@@ -61,6 +61,21 @@ These are per-player and live in `config/workbay-client.toml`, not in the server
 | --- | :-: | --- |
 | `showHostabilityInTooltips` | true | Adds one line to every block tooltip saying whether hosting is possible. |
 | `renderMiniatures` | true | Draws a miniature of each hosted machine in the display case. Turn off on a weak GPU. |
+
+## Mixins
+
+`config/workbay-mixins.properties` is written on first launch and holds one setting:
+
+| Option | Default | What it does |
+| --- | :-: | --- |
+| `remoteScreens` | `true` | Whether a Workbay may open a hosted machine's own screen from where the player stands. |
+
+That feature needs five narrow Mixin injections into vanilla classes. Setting `remoteScreens=false`
+means those classes are **never patched at all**, rather than patched with a handler that returns
+early - which is the difference between a host being able to say the mod does not touch `Level`
+and having to take that on trust. Class transformation happens before any config could be loaded,
+which is why this one option cannot live in the TOML and why changing it needs the process
+restarted, not just the world reloaded. With it off, `/workbay remote` says so.
 
 ## Notes for server owners
 
