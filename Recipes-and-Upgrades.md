@@ -86,6 +86,19 @@ Every upgrade and every Room shares the same shape. Shopsteel above and to the s
 
 The difficulty of the middle item is the price of the upgrade: an iron ingot for one more bay, a nether star for the largest room.
 
+## The UPGRADES screen
+
+![The UPGRADES screen: Expansion Plate 0 of 6, Resonator 0 of 1, Impeller 0 of 2, Anchor 0 of 1](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/wiki/04-upgrades.png)
+
+Each upgrade has a cap, and the screen shows how many you have fitted out of that cap. Six Expansion Plates on top of the two bays a Workbay is born with is where the ceiling of eight comes from.
+
+| Upgrade | Cap |
+| --- | :-: |
+| Expansion Plate | 6 |
+| Resonator | 1 |
+| Impeller | 2 |
+| Anchor | 1 |
+
 ## How many bays do I get?
 
 A Workbay starts with **two bays**. Each Expansion Plate adds one, up to a hard ceiling of **eight**. A server can lower that ceiling - see [[Server Configuration]].
