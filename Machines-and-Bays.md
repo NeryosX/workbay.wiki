@@ -20,10 +20,23 @@ The machine keeps its own screen. Opening it from the Workbay does not move it -
 
 ## What is refused, and why
 
-| Refused | Reason |
+The check runs in order, and the first rule with an opinion wins.
+
+| Rule | What it stops |
 | --- | --- |
-| Multiblock parts | A block that only works as part of a larger formation has nothing to do on its own inside a bay, and hosting it would break the structure it belongs to. |
-| Rotation-driven machines | Some machines behave according to which way they face in the world. Inside the hosting dimension that facing has no meaning, so the machine would quietly misbehave. Workbay refuses it instead of letting it break. |
+| `#workbay:host_allowed` | Nothing. An explicit allow that beats every rule below it. |
+| A Workbay | A Workbay cannot be racked into a Workbay. |
+| `#workbay:host_denied`, `#workbay:host_denied_types` | Whatever a mod or a modpack has tagged. Reported as the pack's decision. |
+| `#c:relocation_not_supported` | Blocks whose own mod says they cannot be moved. Reported as "cannot be moved", which is a different problem. |
+| No block entity | A plain building block. There is nothing in it to keep running. |
+| Three or more connection properties | Cables, pipes and fences - a block that works by joining up with its neighbours, and a bay has none. |
+| Everything else | Nothing. The default is to allow. |
+
+So a multiblock part or a rotation-driven machine is refused **when it is tagged, when its own mod
+marks it immovable, or when it looks like a connecting block** - not because the mod recognises a
+multiblock on sight. An untagged part of a larger structure that carries a block entity will rack,
+and taking it out of its formation is then on you. If something in your pack should be refused and
+is not, `#workbay:host_denied` is the answer; see **[[Modpacks]]**.
 
 Nothing is refused silently. The tooltip names the rule that applied, and so does the command:
 
