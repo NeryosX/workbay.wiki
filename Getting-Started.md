@@ -1,5 +1,3 @@
-# Getting Started
-
 Everything below assumes Minecraft 1.21.1 with NeoForge 21.1.249 or newer, on Java 21.
 
 ## Install
@@ -9,13 +7,15 @@ Drop `workbay-neoforge-1.21.1-<version>.jar` into `mods/` on **both** the client
 Optional, and worth having:
 
 - **JEI** or **EMI** - lets you drag an ingredient straight into a link filter.
-- **Mekanism** - adds chemical channels, and is tested against every Workbay build.
+- **Mekanism** - adds chemical links, and is tested against every Workbay build.
 
 ## Craft the Workbay
 
 4 glass, 4 Shopsteel and an ender pearl. That is deliberately cheap: the Workbay is meant to arrive around the time you build your first furnace, not as an endgame block.
 
-Everything beyond the block itself - upgrades and Rooms - is built on a **Housing** (Shopsteel, obsidian or an Ender Eye, depending on tier). Hold a Housing and the recipes that use it unlock in JEI or EMI.
+Everything beyond the block itself - upgrades and Rooms - is built on a **Housing**: four Shopsteel, four obsidian and an Eye of Ender. There is only one Housing and only one recipe for it; what changes between upgrades is the single item in the middle of the frame.
+
+Put a Housing in your inventory and every upgrade and Room recipe appears in your **recipe book**. (JEI and EMI list them from the start regardless.)
 
 ## Rack your first machine
 
@@ -23,9 +23,11 @@ Everything beyond the block itself - upgrades and Rooms - is built on a **Housin
 
 1. Place the Workbay and right-click it.
 2. Hold the machine you want hosted - a furnace, a Mekanism machine, most single-block machines from any mod.
-3. Click an empty bay.
+3. Pick an empty bay in the left column, then click the large dashed slot beside the machine name.
 
-The machine is now in the private dimension. It is the same block entity it was on the floor: same recipes, same speed, same behaviour. Click its bay and its real screen opens from where you stand.
+The machine is now in the private dimension. It is the same block entity it was on the floor: same recipes, same speed, same behaviour. Select its bay and press **Open its screen**, and the machine's real screen opens from where you stand.
+
+> If a server has turned `remoteScreens` off in `config/workbay-mixins.properties`, that button reads **Enter bay** instead and walks you to the machine. See [[Server Configuration]].
 
 A fresh Workbay has **two bays**. Each Expansion Plate upgrade adds one, up to a ceiling of eight - see [[Recipes and Upgrades]].
 
@@ -35,18 +37,19 @@ A fresh Workbay has **two bays**. Each Expansion Plate upgrade adds one, up to a
 
 | Part | What it shows |
 | --- | --- |
-| Top line | Bays used, channels running, and whether anything is wrong - `8 / 8 bays`, `1 channel`, `no problems`. |
-| Left column | One entry per bay. The small square is that bay direction: green for in, blue for out. |
+| Top line | Bays used, how many channels exist, and whether anything is wrong - `8 / 8 bays`, `1 channel`, `no problems`. The channel count is every configured channel, not only the moving ones. |
+| Left column | One entry per bay. The small square is that bay's state: green running, blue idle, amber no ports, grey empty, dark locked. |
 | Centre | The racked machine, whether it needs power, and its state - `Running` in green when it is working. |
-| Face cube | Drag to turn the block and set which face takes what. Green is in, blue is out. |
-| LINKS | The links on the selected bay, with **+ Add** to create one and **Pair** to bind a Connector. |
+| Face cube | One set of faces per resource. Drag to look at the block from another angle; click a face to cycle it **in** (green), **out** (blue) or off. Leave every face unset and links use whichever face answers. |
+| LINKS | The channels on the selected bay, with **Add** to create one and **Pair** to pair a held Connector. |
 
-## The other two screens
+## The other three screens
 
 The icons in the top-right corner switch screens.
 
+- **UPGRADES** - more bays, faster links, cross-dimension links, chunk loading. See [[Recipes and Upgrades]].
 - **FLOW** - the whole network drawn as a map. See [[Connectors and FLOW]].
-- **UPGRADES** - more bays, extra dimensions, higher transfer rates, chunk loading. See [[Recipes and Upgrades]].
+- **NETWORKS** - which network this block is holding, and how to move one between blocks. A Workbay holding no network opens straight here. See [[Networks and Locking]].
 
 ## When you are not sure
 
@@ -55,7 +58,7 @@ Every item in the mod explains itself in its tooltip when you hold Shift.
 If a block will not go into a bay, ask the game:
 
 ```
-/workbay why <block>
+/workbay why <block id>
 ```
 
 It answers whether that block can be hosted, and if not, which rule stopped it. See [[Machines and Bays]].
