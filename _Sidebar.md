@@ -10,7 +10,7 @@
 
 ### [[Home]]
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-workbay.png" width="16" height="16" align="absmiddle" alt=""> Playing**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-workbay.png" width="16" height="16" align="absmiddle" alt=""> Playing**
 
 - [[Getting Started]]
 - [[Recipes and Upgrades]]
@@ -20,16 +20,16 @@
 - [[Rooms]]
 - [[Networks and Locking]]
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-anchor.png" width="16" height="16" align="absmiddle" alt=""> Running a server**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-anchor.png" width="16" height="16" align="absmiddle" alt=""> Running a server**
 
 - [[Server Configuration]]
 - [[Modpacks]]
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-housing.png" width="16" height="16" align="absmiddle" alt=""> Developing**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-housing.png" width="16" height="16" align="absmiddle" alt=""> Developing**
 
 - [[Building and Contributing]]
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-connector.png" width="16" height="16" align="absmiddle" alt=""> Help**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-connector.png" width="16" height="16" align="absmiddle" alt=""> Help**
 
 - [[FAQ and Troubleshooting]]
 
