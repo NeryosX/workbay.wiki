@@ -1,6 +1,4 @@
-# Items
-
-Every block and item Workbay adds, what it is for, and how you get one. This is the page the
+Every item Workbay adds, what it is for, and how you get one. This is the page the
 recipe grids link to when you click a Workbay item; vanilla items link to the
 [Minecraft Wiki](https://minecraft.wiki) instead.
 
@@ -22,10 +20,12 @@ recipe grids link to when you click a Workbay item; vanilla items link to the
 
 <img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-workbay.png" width="64" height="64" alt="Workbay" title="Workbay&#10;Workbay&#10;Hosts machines out of sight and reaches them through Connectors."> **Workbay** - the block the mod is named after.
 
-Place it, right-click it, and it opens on three screens: **WORKBAY** (the bays), **FLOW**
-(the network drawn as a map) and **UPGRADES**. A machine racked into a bay moves into a
-private dimension and goes on ticking exactly as it did on the floor, and its own screen
-opens from where you stand.
+Place it, right-click it, and it opens on four screens: **WORKBAY** (the bays),
+**UPGRADES**, **FLOW** (the network drawn as a map) and **NETWORKS** (which network this
+block is holding). A machine racked into a bay moves into a private dimension and goes on
+ticking exactly as it did on the floor; select its bay and press **Open its screen** and the
+machine's own screen opens from where you stand. A host who has turned `remoteScreens` off
+in `config/workbay-mixins.properties` gets **Enter bay** instead, which walks you to it.
 
 A fresh Workbay has **two** bays. The network belongs to whoever placed it and is born
 locked; see [[Networks and Locking]].
@@ -47,10 +47,15 @@ for it: if you have Shopsteel, you are building something on this page.
 
 <img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-connector.png" width="64" height="64" alt="Connector" title="Connector&#10;Workbay&#10;A plate you stick on a chest, tank or machine to link it to a bay."> **Connector** - the plate that replaces your pipes.
 
-Stick one on a chest, tank or machine out in the world, right-click a Workbay with it to
-pair it, and switch a channel on. Items, fluids, energy and Mekanism chemicals then move
-between that block and a bay with a direction, a filter and a rate - no cable in between.
-An unpaired Connector says so in its tooltip.
+Right-click a Workbay while holding one - or a whole stack - to pair it, **then** stick it
+on the chest, tank or machine you want reached. Back at the Workbay, press **Add** on a bay,
+pick the Connector, and switch the new channel on. Items, fluids, energy and Mekanism
+chemicals then move between that block and that bay with a direction, a filter, a rate and a
+speed - no cable in between.
+
+A Connector belongs to a **network**, not to a bay: one plate can carry a channel on every
+bay at once. Placing an unpaired one is refused, and right-clicking a Connector already in
+the world opens its rename panel rather than pairing it.
 
 Makes four at a time.
 
@@ -85,7 +90,7 @@ in the middle. They are fitted on the **UPGRADES** screen and consumed when they
 
 ### Impeller
 
-<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-impeller.png" width="64" height="64" alt="Impeller" title="Impeller&#10;Workbay&#10;Links move twice as much, twice as often. Two may be fitted."> Every link on this Workbay moves twice as much per step and waits half as long between steps. Two may be fitted and they stack, so four times the throughput at the top.
+<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-impeller.png" width="64" height="64" alt="Impeller" title="Impeller&#10;Workbay&#10;Links move twice as much, twice as often. Two may be fitted."> Every link on this Workbay moves twice as much per step and waits half as long between steps, so one is worth four times the throughput. Two may be fitted and they stack, which is sixteen times at the top.
 
 <table><tr><td valign="middle"><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty.png" width="72" height="72" alt="" align="top"><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel.png" width="72" height="72" alt="Shopsteel" align="top"></a><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-r.png" width="72" height="72" alt="" align="top"><br><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel.png" width="72" height="72" alt="Shopsteel" align="top"></a><a href="https://minecraft.wiki/w/Breeze_Rod" title="Breeze Rod&#10;Minecraft&#10;Dropped by a breeze, in a trial chamber."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-breeze_rod.png" width="72" height="72" alt="Breeze Rod" align="top"></a><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel-r.png" width="72" height="72" alt="Shopsteel" align="top"></a><br><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-b.png" width="72" height="72" alt="" align="top"><a href="https://github.com/neryosx/workbay/wiki/Items#housing" title="Housing&#10;Workbay&#10;Shopsteel, obsidian and an Ender Eye. Holding one unlocks every upgrade and room recipe."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-housing-b.png" width="72" height="72" alt="Housing" align="top"></a><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-br.png" width="72" height="72" alt="" align="top"></td><td valign="middle" align="center"><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/station-crafting_table.png" width="64" height="64" alt="Crafting Table" title="Crafting Table&#10;Minecraft&#10;This recipe is made in a crafting table."><br><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/arrow.png" width="88" height="72" alt="makes"></td><td valign="middle"><a href="https://github.com/neryosx/workbay/wiki/Items#impeller" title="Impeller&#10;Workbay&#10;Links move twice as much, twice as often. Two may be fitted."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/out-impeller.png" width="104" height="104" alt="Impeller"></a></td></tr></table>
 
@@ -93,7 +98,7 @@ in the middle. They are fitted on the **UPGRADES** screen and consumed when they
 
 ### Resonator
 
-<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-resonator.png" width="64" height="64" alt="Resonator" title="Resonator&#10;Workbay&#10;Lets links reach into other dimensions."> Lets the two ends of a link stand in different dimensions - a bay in the Overworld pulling from a tank in the Nether. Without one, a cross-dimension link reads "Needs Resonator".
+<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-resonator.png" width="64" height="64" alt="Resonator" title="Resonator&#10;Workbay&#10;Lets links reach into other dimensions."> Lets the two ends of a link stand in different dimensions - a bay in the Overworld pulling from a tank in the Nether. Without one, a cross-dimension link reads "Needs a Resonator" ("Off-world" in the narrow column).
 
 <table><tr><td valign="middle"><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty.png" width="72" height="72" alt="" align="top"><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel.png" width="72" height="72" alt="Shopsteel" align="top"></a><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-r.png" width="72" height="72" alt="" align="top"><br><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel.png" width="72" height="72" alt="Shopsteel" align="top"></a><a href="https://minecraft.wiki/w/Eye_of_Ender" title="Eye of Ender&#10;Minecraft&#10;An ender pearl and blaze powder."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-ender_eye.png" width="72" height="72" alt="Eye of Ender" align="top"></a><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel-r.png" width="72" height="72" alt="Shopsteel" align="top"></a><br><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-b.png" width="72" height="72" alt="" align="top"><a href="https://github.com/neryosx/workbay/wiki/Items#housing" title="Housing&#10;Workbay&#10;Shopsteel, obsidian and an Ender Eye. Holding one unlocks every upgrade and room recipe."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-housing-b.png" width="72" height="72" alt="Housing" align="top"></a><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-br.png" width="72" height="72" alt="" align="top"></td><td valign="middle" align="center"><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/station-crafting_table.png" width="64" height="64" alt="Crafting Table" title="Crafting Table&#10;Minecraft&#10;This recipe is made in a crafting table."><br><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/arrow.png" width="88" height="72" alt="makes"></td><td valign="middle"><a href="https://github.com/neryosx/workbay/wiki/Items#resonator" title="Resonator&#10;Workbay&#10;Lets links reach into other dimensions."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/out-resonator.png" width="104" height="104" alt="Resonator"></a></td></tr></table>
 
@@ -101,7 +106,7 @@ in the middle. They are fitted on the **UPGRADES** screen and consumed when they
 
 ### Anchor
 
-<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-anchor.png" width="64" height="64" alt="Anchor" title="Anchor&#10;Workbay&#10;Keeps this network running while you are online and away from it."> Keeps the network running with nobody standing there, for a grace period after you log out. This is the one chunk-loading thing the mod does, and it is the first thing a busy server turns off.
+<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-anchor.png" width="64" height="64" alt="Anchor" title="Anchor&#10;Workbay&#10;Keeps this network running while you are online and away from it."> Keeps the network running with nobody standing there, for as long as you are online anywhere in the world - plus a grace period after you log out. This is the one chunk-loading thing the mod does, and it is the first thing a busy server turns off.
 
 <table><tr><td valign="middle"><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty.png" width="72" height="72" alt="" align="top"><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel.png" width="72" height="72" alt="Shopsteel" align="top"></a><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-r.png" width="72" height="72" alt="" align="top"><br><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel.png" width="72" height="72" alt="Shopsteel" align="top"></a><a href="https://minecraft.wiki/w/Heart_of_the_Sea" title="Heart of the Sea&#10;Minecraft&#10;Found in buried treasure chests."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-heart_of_the_sea.png" width="72" height="72" alt="Heart of the Sea" align="top"></a><a href="https://github.com/neryosx/workbay/wiki/Items#shopsteel" title="Shopsteel&#10;Workbay&#10;Iron and an amethyst shard. Everything here is built from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-shopsteel-r.png" width="72" height="72" alt="Shopsteel" align="top"></a><br><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-b.png" width="72" height="72" alt="" align="top"><a href="https://github.com/neryosx/workbay/wiki/Items#housing" title="Housing&#10;Workbay&#10;Shopsteel, obsidian and an Ender Eye. Holding one unlocks every upgrade and room recipe."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-housing-b.png" width="72" height="72" alt="Housing" align="top"></a><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-empty-br.png" width="72" height="72" alt="" align="top"></td><td valign="middle" align="center"><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/station-crafting_table.png" width="64" height="64" alt="Crafting Table" title="Crafting Table&#10;Minecraft&#10;This recipe is made in a crafting table."><br><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/arrow.png" width="88" height="72" alt="makes"></td><td valign="middle"><a href="https://github.com/neryosx/workbay/wiki/Items#anchor" title="Anchor&#10;Workbay&#10;Keeps this network running while you are online and away from it."><img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/out-anchor.png" width="104" height="104" alt="Anchor"></a></td></tr></table>
 
@@ -113,9 +118,14 @@ in the middle. They are fitted on the **UPGRADES** screen and consumed when they
 
 <img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-room.png" width="64" height="64" alt="Room" title="Room&#10;Workbay&#10;3 x 3 x 3 inside. Goes in a bay."> A Room is a build you can pick up and carry, and it racks into a bay like a machine.
 
-Right-click a placed Room to step inside. Everything you build in there travels with the
-item, so a Room can be handed to another player, carried across a world, or stored in a
-bay. Three sizes, same frame, a rarer middle item each time.
+A Room goes in a bay, never on the ground - right-clicking the world with one is refused.
+Rack it into an empty bay and press **Enter** on that bay's panel to step inside.
+Everything you build in there travels with the item, so a Room can be handed to another
+player, carried across a world, or stored in a bay. Three sizes, same frame, a rarer middle
+item each time.
+
+A bay holding a room has no face cube and no channels of its own; a room reaches the network
+through Connectors placed inside it, and those travel with it.
 
 | | Room | Inside | Middle item |
 | :-: | --- | :-: | --- |
