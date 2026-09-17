@@ -3,15 +3,14 @@ Workbay builds with Gradle against NeoForge. You need **Java 21** and **NeoForge
 ## Commands
 
 ```
-./gradlew build            # build the mod jar
-./gradlew runClient        # launch a dev client
-./tools/verify.sh          # build, 186 gametests, doc budget, text widths, lang keys
-./tools/verify.sh --fast   # the same, minus the gametest server
-./gradlew runBenchmark     # the performance scenarios (minutes)
-./tools/publish.sh         # dry-run the release
+./gradlew build              # build the mod jar
+./gradlew runClient          # launch a dev client
+./gradlew check              # compile every source set, main, datagen and gametest
+./gradlew runGameTestServer  # the 189 gametests
+./gradlew runBenchmark       # the performance scenarios (minutes)
 ```
 
-`verify.sh` is the gate, and it is more than the tests: it builds, runs the 186 gametests, then checks the documentation budget, the text widths and the language keys.
+`build` plus `runGameTestServer` is the gate. `check` is wired to compile the datagen and gametest source sets as well, so a compile error there cannot pass the build and surface only when somebody runs the tests.
 
 `runClient` takes a few useful flags:
 
@@ -24,18 +23,18 @@ Workbay builds with Gradle against NeoForge. You need **Java 21** and **NeoForge
 ## Before you open a pull request
 
 ```
-./tools/verify.sh
+./gradlew build runGameTestServer
 ```
 
 A change that touches block behaviour, networking (Connectors and FLOW) or Rooms should come with a gametest that covers it. The suite exists so that regressions in hosting and transfer are caught before a release, not after.
 
-The performance scenarios in `PerfBench` are gated behind `runBenchmark` and pass trivially without it, so a number quoted from a normal `verify.sh` run is not a measurement.
+The performance scenarios in `PerfBench` are gated behind `runBenchmark` and pass trivially without it, so a number quoted from an ordinary gametest run is not a measurement.
 
 ## Workflow
 
-`master` is protected: it takes no direct pushes, and changes arrive through a pull request.
+Changes from outside the project arrive through a pull request.
 
-1. Fork the repository, or branch it if you have write access.
+1. Fork the repository.
 2. Branch off `master` with a name that says what the change does - `fix/connector-filter-crash`, `feature/room-preview`.
 3. Keep the change focused; unrelated cleanup belongs in its own pull request.
 4. Open the pull request against `master` and fill in the template.
@@ -44,7 +43,7 @@ The full guide is in [CONTRIBUTING.md](https://github.com/neryosx/workbay/blob/m
 
 ## Documentation
 
-The wiki is written in `docs/wiki/`, one markdown file per page, and reaches the wiki through a pull request like any other change - see the same guide.
+The wiki is written in `docs/wiki/`, one markdown file per page, and a change to it is a change to the repository like any other - see the same guide. The pages are copied to the wiki afterwards.
 
 ## Reporting instead of coding
 
