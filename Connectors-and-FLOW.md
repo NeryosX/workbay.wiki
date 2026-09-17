@@ -6,6 +6,10 @@ A hosted machine still has to reach the world: ore has to get in, ingots have to
 
 A Connector is a small plate you stick on any chest, tank or machine out in the world. It is the endpoint a bay talks to.
 
+![One Workbay where a floor of machines used to be, with chests plugged in through Connectors](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/wiki/01-workbay-in-world.png)
+
+That is the whole network above ground: one block, and the chests it feeds. Everything else is inside.
+
 ![A chest feeding a hosted furnace through a Connector; the link goes Running](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/03-link-running.gif)
 
 To wire one up:
