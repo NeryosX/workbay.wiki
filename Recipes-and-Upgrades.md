@@ -4,18 +4,6 @@ Two items hold the whole tree together: **Shopsteel**, the metal everything is m
 
 Hold any Workbay item and its recipes unlock in JEI or EMI. Every item also explains itself in its tooltip behind Shift.
 
-## The items
-
-| | Item | What it is |
-| :-: | --- | --- |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/shopsteel.png" width="40" alt="shopsteel"> | **Shopsteel** | The metal of the mod. Iron and amethyst. Everything starts here. |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/housing.png" width="40" alt="housing"> | **Housing** | The frame under every upgrade and every Room. |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/connector.png" width="40" alt="connector"> | **Connector** | The plate you stick on a chest, tank or machine so a bay can reach it. |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/expansion_plate.png" width="40" alt="expansion_plate"> | **Expansion Plate** | Upgrade: one more bay. |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/impeller.png" width="40" alt="impeller"> | **Impeller** | Upgrade: faster links. |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/resonator.png" width="40" alt="resonator"> | **Resonator** | Upgrade: links across dimensions. |
-| <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/anchor.png" width="40" alt="anchor"> | **Anchor** | Upgrade: keeps running while you are away. |
-
 ## The order to build in
 
 ```mermaid
@@ -28,80 +16,73 @@ flowchart LR
   H --> R[Rooms]
 ```
 
-Shopsteel first, then the block itself, then Connectors so it can reach the world. The Housing comes later and opens everything else.
+---
 
 ## Step 1 - Shopsteel
 
-Shapeless: **1 Iron Ingot + 1 Amethyst Shard**, in any arrangement.
+![Shopsteel: one iron ingot and one amethyst shard, shapeless, makes two](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-shopsteel.png)
 
-Makes **2 Shopsteel**.
+Shapeless, so the two ingredients go anywhere in the grid. **Makes 2.**
 
 ## Step 2 - The Workbay
 
-| | | |
-| :-: | :-: | :-: |
-| Glass | Shopsteel | Glass |
-| Shopsteel | Ender Pearl | Shopsteel |
-| Glass | Shopsteel | Glass |
+![Workbay: four glass, four Shopsteel and an ender pearl](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-workbay.png)
 
-Makes **1 Workbay**. Four glass, four Shopsteel and an ender pearl - cheap on purpose, so the block arrives around your first furnace rather than at the end of the game.
+Cheap on purpose, so the block arrives around your first furnace rather than at the end of the game.
 
 ## Step 3 - Connectors
 
-| | | |
-| :-: | :-: | :-: |
-| Shopsteel | Redstone | Shopsteel |
+![Connector: Shopsteel, redstone, Shopsteel in one row, makes four](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-connector.png)
 
-Makes **4 Connectors**. One row, anywhere in the grid.
+One row, anywhere in the grid. **Makes 4.**
 
 ## Step 4 - The Housing
 
-| | | |
-| :-: | :-: | :-: |
-| Shopsteel | Obsidian | Shopsteel |
-| Obsidian | Eye of Ender | Obsidian |
-| Shopsteel | Obsidian | Shopsteel |
+![Housing: Shopsteel corners, obsidian edges, an eye of ender in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-housing.png)
 
-Makes **1 Housing**. Nothing below uses it up faster than you can make it, but it is the gate: no Housing, no upgrades and no Rooms.
+The gate to everything below: no Housing, no upgrades and no Rooms.
+
+---
 
 ## Step 5 - One frame, seven results
 
-Every upgrade and every Room shares the same shape. Shopsteel above and to the sides, a Housing underneath, and **one item in the middle that decides what comes out**:
+Every upgrade and every Room shares the same shape. Shopsteel above and to the sides, a Housing underneath, and **one item in the middle that decides what comes out**. The difficulty of that middle item is the price of the upgrade.
 
-| | | |
-| :-: | :-: | :-: |
-| | Shopsteel | |
-| Shopsteel | *middle item* | Shopsteel |
-| | Housing | |
+### Upgrades
 
-| Middle item | Result | What it does |
-| --- | --- | --- |
-| Iron Ingot | **Expansion Plate** | One more bay on this rack. A machine lives in a bay, so this is how many machines one Workbay can hold at once. |
-| Breeze Rod | **Impeller** | Every link on this Workbay moves twice as much per step and waits half as long between steps. Two of them stack. |
-| Eye of Ender | **Resonator** | Lets the two ends of a link stand in different dimensions. |
-| Heart of the Sea | **Anchor** | Keeps the network running with nobody standing there. |
-| Diamond | **Room** | A room with 3 blocks of space inside. |
-| Echo Shard | **Wide Room** | 9 blocks inside. |
-| Nether Star | **Vast Room** | 13 blocks inside. |
+| Recipe | What it does |
+| --- | --- |
+| ![Expansion Plate: iron ingot in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-expansion-plate.png) | <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/expansion_plate.png" width="36" alt="expansion_plate"> **Expansion Plate** - *+1 bay*<br>One more bay on this rack. A machine lives in a bay, so this is how many machines one Workbay can hold at once. |
+| ![Impeller: breeze rod in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-impeller.png) | <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/impeller.png" width="36" alt="impeller"> **Impeller** - *Faster links*<br>Every link on this Workbay moves twice as much per step and waits half as long between steps. Two of them stack. |
+| ![Resonator: eye of ender in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-resonator.png) | <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/resonator.png" width="36" alt="resonator"> **Resonator** - *Any dimension*<br>Lets the two ends of a link stand in different dimensions. |
+| ![Anchor: heart of the sea in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-anchor.png) | <img src="https://raw.githubusercontent.com/neryosx/workbay/master/src/main/resources/assets/workbay/textures/item/anchor.png" width="36" alt="anchor"> **Anchor** - *While away*<br>Keeps the network running with nobody standing there. |
 
-The difficulty of the middle item is the price of the upgrade: an iron ingot for one more bay, a nether star for the largest room.
+### Rooms
+
+| Recipe | Interior |
+| --- | --- |
+| ![Room: diamond in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-room.png) | **Room** - 3 blocks of space inside |
+| ![Wide Room: echo shard in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-wide-room.png) | **Wide Room** - 9 blocks inside |
+| ![Vast Room: nether star in the middle](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/recipes/recipe-vast-room.png) | **Vast Room** - 13 blocks inside |
+
+---
 
 ## The UPGRADES screen
 
 ![The UPGRADES screen: Expansion Plate 0 of 6, Resonator 0 of 1, Impeller 0 of 2, Anchor 0 of 1](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/wiki/04-upgrades.png)
 
-Each upgrade has a cap, and the screen shows how many you have fitted out of that cap. Six Expansion Plates on top of the two bays a Workbay is born with is where the ceiling of eight comes from.
+Each upgrade has a cap, and the screen shows how many you have fitted out of it.
 
 | Upgrade | Cap |
 | --- | :-: |
 | Expansion Plate | 6 |
-| Resonator | 1 |
 | Impeller | 2 |
+| Resonator | 1 |
 | Anchor | 1 |
 
 ## How many bays do I get?
 
-A Workbay starts with **two bays**. Each Expansion Plate adds one, up to a hard ceiling of **eight**. A server can lower that ceiling - see [[Server Configuration]].
+A Workbay starts with **two bays**. Each Expansion Plate adds one, up to a hard ceiling of **eight** - two plus six plates. A server can lower that ceiling; see [[Server Configuration]].
 
 ---
 
