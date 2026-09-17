@@ -1,15 +1,17 @@
-# Building and Contributing
-
 Workbay builds with Gradle against NeoForge. You need **Java 21** and **NeoForge 21.1.249 or newer** for Minecraft 1.21.1.
 
 ## Commands
 
 ```
-./gradlew build          # build the mod jar
-./gradlew runClient      # launch a dev client
-./tools/verify.sh        # run the gametest suite (186 tests)
-./tools/publish.sh       # dry-run the release
+./gradlew build            # build the mod jar
+./gradlew runClient        # launch a dev client
+./tools/verify.sh          # build, 186 gametests, doc budget, text widths, lang keys
+./tools/verify.sh --fast   # the same, minus the gametest server
+./gradlew runBenchmark     # the performance scenarios (minutes)
+./tools/publish.sh         # dry-run the release
 ```
+
+`verify.sh` is the gate, and it is more than the tests: it builds, runs the 186 gametests, then checks the documentation budget, the text widths and the language keys.
 
 `runClient` takes a few useful flags:
 
@@ -21,13 +23,13 @@ Workbay builds with Gradle against NeoForge. You need **Java 21** and **NeoForge
 
 ## Before you open a pull request
 
-Run the gametests:
-
 ```
 ./tools/verify.sh
 ```
 
 A change that touches block behaviour, networking (Connectors and FLOW) or Rooms should come with a gametest that covers it. The suite exists so that regressions in hosting and transfer are caught before a release, not after.
+
+The performance scenarios in `PerfBench` are gated behind `runBenchmark` and pass trivially without it, so a number quoted from a normal `verify.sh` run is not a measurement.
 
 ## Workflow
 
@@ -39,6 +41,10 @@ A change that touches block behaviour, networking (Connectors and FLOW) or Rooms
 4. Open the pull request against `master` and fill in the template.
 
 The full guide is in [CONTRIBUTING.md](https://github.com/neryosx/workbay/blob/master/CONTRIBUTING.md).
+
+## Documentation
+
+The wiki is written in `docs/wiki/`, one markdown file per page, and reaches the wiki through a pull request like any other change - see the same guide.
 
 ## Reporting instead of coding
 
