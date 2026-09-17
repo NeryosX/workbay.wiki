@@ -52,7 +52,7 @@ answer gets recorded.
 
 ## Start here
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-workbay.png" width="20" height="20" align="absmiddle" alt=""> For players**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-workbay.png" width="20" height="20" align="absmiddle" alt=""> For players**
 
 - **[[Getting Started]]** - install, craft, rack your first machine.
 - **[[Recipes and Upgrades]]** - what to craft, in what order, and what each upgrade does.
@@ -63,12 +63,12 @@ answer gets recorded.
 - **[[Networks and Locking]]** - who owns a network, and how to share it.
 - **[[FAQ and Troubleshooting]]** - when something looks wrong.
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-anchor.png" width="20" height="20" align="absmiddle" alt=""> For server hosts and modpack authors**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-anchor.png" width="20" height="20" align="absmiddle" alt=""> For server hosts and modpack authors**
 
 - **[[Server Configuration]]** - every server and client option, its default and what it does.
 - **[[Modpacks]]** - licence, shipping your own defaults, deciding what may be hosted, performance.
 
-**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/slot-housing.png" width="20" height="20" align="absmiddle" alt=""> For developers**
+**<img src="https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/slots/icon-housing.png" width="20" height="20" align="absmiddle" alt=""> For developers**
 
 - **[[Building and Contributing]]** - dev setup, the gametest suite, opening a pull request.
 - [CONTRIBUTING.md](https://github.com/neryosx/workbay/blob/master/CONTRIBUTING.md) - the workflow in full.
