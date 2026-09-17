@@ -9,7 +9,7 @@ list is on **[[Server Configuration]]**.
 
 ## What you are shipping
 
-| | |
+| What | Value |
 | --- | --- |
 | Mod id | `workbay` |
 | Minecraft | 1.21.1 |
