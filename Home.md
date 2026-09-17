@@ -32,10 +32,12 @@ It saves space, never TPS: a hosted machine is the same block entity, ticking th
 ## Start here
 
 - **[[Getting Started]]** - install, craft, rack your first machine.
+- **[[Recipes and Upgrades]]** - what to craft, in what order, and what each upgrade does.
 - **[[Machines and Bays]]** - what can be hosted, what is refused and why.
 - **[[Connectors and FLOW]]** - linking without cables, filters, rates, reading the map.
 - **[[Rooms]]** - builds you can pick up and carry.
 - **[[Networks and Locking]]** - who owns a network, and how to share it.
+- **[[Server Configuration]]** - every server option and its default.
 - **[[Building and Contributing]]** - dev setup, the test suite, pull requests.
 - **[[FAQ and Troubleshooting]]** - when something looks wrong.
 
