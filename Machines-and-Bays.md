@@ -11,12 +11,12 @@ The eight machines above all fit in one Workbay. They keep running while they ar
 - Vanilla single-block machines: furnaces, blast furnaces, smokers, and the like.
 - Most single-block machines from other mods.
 - Mekanism machines. Mekanism is the integration tested against every build.
+- Rooms, which rack exactly like a machine. See [[Rooms]].
 
 ![A hosted Mekanism Rotary Condensentrator opened from the Workbay, with the line: Opened from here. Bay 2. The machine itself stays in its bay.](https://raw.githubusercontent.com/neryosx/workbay/master/docs/media/wiki/06-remote-mekanism-screen.png)
 
 The machine keeps its own screen. Opening it from the Workbay does not move it - the line at the bottom says which bay it is answering from, and the machine stays there.
 
-- Rooms, which rack exactly like a machine. See [[Rooms]].
 
 ## What is refused, and why
 
