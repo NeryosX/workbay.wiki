@@ -1,13 +1,13 @@
-# Recipes and Upgrades
-
 Two items hold the whole tree together: **Shopsteel**, the metal everything is made of, and
 the **Housing**, the frame every upgrade and every Room is built on. Once you have those two,
 the rest of the mod is one pattern with a different item in the middle.
 
 Every slot below is a link. Hover it for what the item is and where it comes from; click it
 for its page - the [Minecraft Wiki](https://minecraft.wiki) for vanilla items, [[Items]] for
-ours. In game, hold any Workbay item and its recipes unlock in JEI or EMI, and Shift shows
-the same description in the tooltip.
+ours. In game it is the ingredient in your inventory that puts a recipe in your **recipe
+book**: iron and amethyst unlock Shopsteel, Shopsteel unlocks the Workbay, the Connector and
+the Housing, and a Housing unlocks the four upgrades and the three Rooms. JEI and EMI list
+everything from the start. Shift on any item shows the same description in its tooltip.
 
 ## The order to build in
 
