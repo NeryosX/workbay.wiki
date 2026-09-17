@@ -27,7 +27,7 @@ Everything beyond the block itself - upgrades and Rooms - is built on a **Housin
 
 The machine is now in the private dimension. It is the same block entity it was on the floor: same recipes, same speed, same behaviour. Click its bay and its real screen opens from where you stand.
 
-A fresh Workbay has eight bays. Upgrades add more.
+A fresh Workbay has **two bays**. Each Expansion Plate upgrade adds one, up to a ceiling of eight - see [[Recipes and Upgrades]].
 
 ## Reading the WORKBAY screen
 
@@ -46,7 +46,7 @@ A fresh Workbay has eight bays. Upgrades add more.
 The icons in the top-right corner switch screens.
 
 - **FLOW** - the whole network drawn as a map. See [[Connectors and FLOW]].
-- **UPGRADES** - more bays, extra dimensions, higher transfer rates, chunk loading.
+- **UPGRADES** - more bays, extra dimensions, higher transfer rates, chunk loading. See [[Recipes and Upgrades]].
 
 ## When you are not sure
 
