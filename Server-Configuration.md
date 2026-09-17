@@ -1,6 +1,17 @@
 # Server Configuration
 
-Server-side options live in `workbay-server.toml` in the config folder. Defaults below are what ships with the mod.
+Workbay has two config files. Both are plain TOML and neither needs a restart of anything but
+the world.
+
+| File | Where it lives | Who it is for |
+| --- | --- | --- |
+| `workbay-server.toml` | `<world>/serverconfig/` - it is a NeoForge **server** config, so each world carries its own copy | The host. Everything on this page except the last section. |
+| `workbay-client.toml` | `config/` in the instance | Each player, for their own client. |
+
+A new world copies its server config from the instance's `defaultconfigs/` folder, which is where
+a modpack ships its own values - see **[[Modpacks]]**.
+
+Defaults below are what ships with the mod.
 
 ## Bays, networks and rooms
 
@@ -44,7 +55,7 @@ Both default to zero, so a Workbay costs no energy out of the box. Raise them if
 
 ## Client options
 
-These are per-player and live in the client config, not the server one.
+These are per-player and live in `config/workbay-client.toml`, not in the server config.
 
 | Option | Default | What it does |
 | --- | :-: | --- |
@@ -59,4 +70,4 @@ These are per-player and live in the client config, not the server one.
 
 ---
 
-See also: [[Recipes and Upgrades]] and [[Connectors and FLOW]].
+See also: **[[Modpacks]]**, **[[Recipes and Upgrades]]**, **[[Connectors and FLOW]]**.
