@@ -14,9 +14,16 @@ That is the whole network above ground: one block, and the chests it feeds. Ever
 
 To wire one up:
 
-1. Craft a Connector and place it against the block you want linked.
-2. Open the Workbay, pick the bay, and press **Pair**, then click the Connector to bind it.
-3. Press **+ Add** on that bay to create a link, tick the Connector, and switch the row on.
+1. Craft a Connector and **hold it** - main hand or offhand.
+2. Open the Workbay, pick the bay you want it to serve, and press **Pair**. That stamps the
+   Connector in your hand with this Workbay and that bay.
+3. **Now** place the Connector against the chest, tank or machine you want linked.
+4. Press **+ Add** on that bay to create a link, tick the Connector, and switch the row on.
+
+> **Pair before you place.** A Connector is paired as an *item*, never as a block that is already
+> in the world. Place an unpaired one and it tells you so and sits inactive - you have to break it
+> and pair it in hand. Pair reads the Connector out of either hand, so the easy way is to hold it
+> in the offhand and open the screen with an empty main hand.
 
 No cable is run at any point, and the two blocks do not need to be next to each other.
 
@@ -26,7 +33,7 @@ No cable is run at any point, and the two blocks do not need to be next to each 
 | --- | --- | --- |
 | Items | - | Filter by item; drag one in from JEI or EMI. |
 | Fluids | - | Tanks and fluid-handling machines. |
-| Energy | - | Shared across every bay on the network automatically. |
+| Energy | - | Per bay, like every other link: it powers the machine in its own bay. A second powered machine needs its own energy link. |
 | Chemicals | Mekanism | Appears only when Mekanism is installed. |
 
 Every link has three settings:
