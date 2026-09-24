@@ -2,11 +2,11 @@ Workbay has three config files.
 
 | File | Where it lives | Who it is for |
 | --- | --- | --- |
-| `workbay-server.toml` | `<world>/serverconfig/` - it is a NeoForge **server** config, so each world carries its own copy | The host. Everything on this page except the last two sections. |
+| `workbay-server.toml` | `config/` - a NeoForge **server** config; a copy in `<world>/serverconfig/` overrides it for that world | The host. Everything on this page except the last two sections. |
 | `workbay-client.toml` | `config/` in the instance | Each player, for their own client. |
 | `workbay-mixins.properties` | `config/` in the instance | The host, once. Read before Minecraft's own classes load, so it is the one file here that needs a full restart. |
 
-A new world copies its server config from the instance's `defaultconfigs/` folder, which is where a modpack ships its own values - see **[[Modpacks]]**.
+A modpack ships its own values in that same `config/` file - see **[[Modpacks]]**.
 
 Defaults below are what ships with the mod, and the range is what the file will accept.
 
@@ -20,6 +20,7 @@ Top-level keys in `workbay-server.toml`.
 | `maxNetworksPerPlayer` | 2 | 1 - 64 | How many separate Workbay networks one player may own. |
 | `roomsLoadWithWorkbay` | false | - | Off: a room runs only while somebody is standing in it. On: each room in a bay is one more loaded chunk for as long as the Workbay's own chunk is loaded. |
 | `blockSounds` | true | - | Whether a Workbay makes any sound at its own position. |
+| `greeting` | true | - | Whether a player meeting Workbay for the first time gets its one line in chat, with a link to the issue tracker. Said once per game, remembered by the client; off, the mod never writes to chat on joining. |
 | `allowCrossDimensionLinks` | true | - | Whether the Resonator upgrade does anything. Off means no link may cross a dimension, and the row reads *Needs a Resonator* for good. |
 
 ## Links and throughput

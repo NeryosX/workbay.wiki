@@ -18,11 +18,13 @@ Workbay adds one dimension of its own, `workbay:backshop`, for hosted machines a
 
 ## Shipping your own defaults
 
-The server options are a NeoForge **server** config, so the live file lives inside each world at `<world>/serverconfig/workbay-server.toml` rather than in the instance's `config/` folder. A new world copies its defaults from the instance's `defaultconfigs/` folder, which is where a pack puts its own values:
+The server options are a NeoForge **server** config. On NeoForge for 1.21.1 the live file is the instance's own, so a pack ships its values in:
 
 ```
-<instance>/defaultconfigs/workbay-server.toml
+<instance>/config/workbay-server.toml
 ```
+
+A single world can still override it with a copy in `<world>/serverconfig/workbay-server.toml`.
 
 Client options are an ordinary client config at `config/workbay-client.toml`. The third file, `config/workbay-mixins.properties`, is not TOML and is read before class transformation - see [[Server Configuration]].
 
@@ -39,6 +41,9 @@ Client options are an ordinary client config at `config/workbay-client.toml`. Th
 | `maxNetworksPerPlayer` | `2` | Your pack is built around one big base, or around many small ones. |
 | `throughput.powerPerLinkPerTick` / `throughput.powerPerMove` | `0` | You want links to cost FE. Both zero means a Workbay is free to run, and every power readout stays hidden while they are. |
 | `allowCrossDimensionLinks` | `true` | You do not want a network reaching into the Nether or the End. This disables the Resonator. |
+| `greeting` | `true` | You want the mod silent in chat. On, a player's first join ever prints one line (thanks, and the issue tracker) and nothing after it. |
+
+Workbay's update notice on the Mods screen is NeoForge's own. `versionCheck = false` in `config/fml.toml` turns it off for every mod in the pack at once.
 
 ## Deciding what may be hosted
 
